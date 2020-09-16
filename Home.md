@@ -1,1 +1,1 @@
-Welcome to the xuhongxu96 wiki!
+随手记点东西
